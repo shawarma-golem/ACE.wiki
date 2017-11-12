@@ -1,15 +1,17 @@
 ## Links
-[ACEmulator Official Website](https://acemulator.org/)
+**[ACEmulator Official Website](https://acemulator.org/)**
+**[ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)**
 
-[ACEmulator Discord](https://discord.gg/mVtGhSv)
+**[Youtube Channel](https://www.youtube.com/channel/UCrtuJP-D4Y4xai3NksH_g6w)**
 
-[ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)
+**[Trello](https://trello.com/b/DXQUfVHj/acemulator-server-project)**
 
-[Youtube Channel](https://www.youtube.com/channel/UCrtuJP-D4Y4xai3NksH_g6w)
+**[Zegeger's Protocol Viewer](https://acemulator.org/ProtocolViewer/Protocol.php)**
 
-[Trello](https://trello.com/b/DXQUfVHj/acemulator-server-project)
+---
 
-[Zegeger's Protocol Viewer](https://acemulator.org/ProtocolViewer/Protocol.php)
+**Join us on [Discord](https://discord.gg/mVtGhSv)**
 
+---
 
 ACE is currently under development and information on this wiki is suspect to change over time.
