@@ -6,22 +6,19 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 * About ACE
 	* Introduction
 	* Main Systems of ACE
-		* Projects
 	* General Code Layout
-		* Projects
 	* Threading Model
 
 * Getting Started
 	* Creating and Hosting an ACE Server
-		* Local Servers
-		* Public Servers
+	* Setting up a Public Server
 	* Authentication Methods
 
 * Contributing to ACE
 	* Join the ACE Discord
 	* Using Trello
 	* Using GitHub
-		* [Code Style](https://github.com/ACEmulator/ACE/wiki/Code-Style)
+	* [Code Style](https://github.com/ACEmulator/ACE/wiki/Code-Style)
 
 * Roadmap
 	* Recently developed
