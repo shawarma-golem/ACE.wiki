@@ -30,15 +30,3 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 
 * FAQs
 * Glossary
-
-***
-## Important Links
-* [ACEmulator Official Website](https://acemulator.org/)
-* [ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)
-* [Trello](https://trello.com/b/DXQUfVHj/acemulator-server-project)
-* [Zegeger's Protocol Viewer](https://acemulator.org/ProtocolViewer/Protocol.php)
-
-
-
-
-ACE is currently under development and information on this wiki is suspect to change over time.
