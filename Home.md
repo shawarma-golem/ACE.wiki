@@ -17,18 +17,8 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 		* Public Servers
 	* Authentication Methods
 
-* Content Creation and Modification
-	* What are Weenies?
-	* How are Weenies managed with ACE/the API? (Flowcharts)
-		* Working with the API
-	* Weenie Editor
-		* Capabilities
-		* Using the Weenie Editor Web App
-		* The Weenie Editor in Action (Demo)
-		* Submitting Weenies to GitHub
-
 * Contributing to ACE
-	* Using Discord
+	* Join the ACE Discord
 	* Using Trello
 	* Using GitHub
 		* [Code Style](https://github.com/ACEmulator/ACE/wiki/Code-Style)
@@ -37,5 +27,9 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Recently developed
 	* Under development
 	* Tasks to be done
+
+* FAQs
+* Glossary
+* Important Links
 
 ACE is currently under development and information on this wiki is suspect to change over time.
