@@ -1,9 +1,9 @@
 ## Links
-#### Join us on [Discord](https://discord.gg/mVtGhSv)!
+### Join us on [Discord](https://discord.gg/mVtGhSv)!
 
 ---
 
-**[ACEmulator Official Website](https://acemulator.org/)**
+[ACEmulator Official Website](https://acemulator.org/)
 
 **[ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)**
 
