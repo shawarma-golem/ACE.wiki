@@ -1,5 +1,5 @@
 ## Links
-###Join us on [Discord](https://discord.gg/mVtGhSv)!
+#### Join us on [Discord](https://discord.gg/mVtGhSv)!
 
 ---
 
