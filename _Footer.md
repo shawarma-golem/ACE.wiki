@@ -3,15 +3,15 @@
 
 ---
 
-__[ACEmulator Official Website](https://acemulator.org/)__
+[ACEmulator Official Website](https://acemulator.org/)
 
-**[ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)**
+[ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)
 
-**[Youtube Channel](https://www.youtube.com/channel/UCrtuJP-D4Y4xai3NksH_g6w)**
+[Youtube Channel](https://www.youtube.com/channel/UCrtuJP-D4Y4xai3NksH_g6w)
 
-**[Trello](https://trello.com/b/DXQUfVHj/acemulator-server-project)**
+[Trello](https://trello.com/b/DXQUfVHj/acemulator-server-project)
 
-**[Zegeger's Protocol Viewer](https://acemulator.org/ProtocolViewer/Protocol.php)**
+[Zegeger's Protocol Viewer](https://acemulator.org/ProtocolViewer/Protocol.php)
 
 ---
 
