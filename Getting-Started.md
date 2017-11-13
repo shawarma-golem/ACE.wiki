@@ -1,1 +1,1 @@
-Please watch the [Video Tutorial](https://youtu.be/FVkywHelBYE)
+[Video Tutorial](https://youtu.be/FVkywHelBYE)
