@@ -4,7 +4,7 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 
 ## Contents
 1. [[About ACE|About ACE Core]]
-	* Introduction
+	* [[What is ACE Core|About ACE Core#what-is-ace-core]]
 	* Main Systems of ACE
 	* General Code Layout
 	* Threading Model
