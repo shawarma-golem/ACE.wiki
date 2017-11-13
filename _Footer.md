@@ -3,7 +3,7 @@
 
 ---
 
-[ACEmulator Official Website](https://acemulator.org/)
+[ACEmulator Official Website and Forums](https://acemulator.org/)
 
 [ACEmulator Wiki](https://acemulator.org/wiki/index.php/Main_Page)
 
