@@ -10,7 +10,7 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Threading Model
 
 2. [[Getting Started|Getting Started]]
-	* Creating and Hosting an ACE Server
+	* [[Creating and Hosting an ACE Server|Getting Started#creating and hosting an ace server]]
 	* Setting up a Public Server
 	* Authentication Methods
 
