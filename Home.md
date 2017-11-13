@@ -26,5 +26,4 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Under development
 	* Tasks to be done
 
-* FAQs
 * Glossary
