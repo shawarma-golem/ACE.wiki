@@ -9,8 +9,6 @@
 
 [Youtube Channel](https://www.youtube.com/channel/UCrtuJP-D4Y4xai3NksH_g6w)
 
-[Trello](https://trello.com/b/DXQUfVHj/acemulator-server-project)
-
 [Zegeger's Protocol Viewer](https://acemulator.org/ProtocolViewer/Protocol.php)
 
 ---
