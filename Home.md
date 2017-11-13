@@ -3,27 +3,25 @@
 This wiki will cover the mechanics behind ACE and its associated systems, as well as how to use the emulator to manage an Asheron's Call world and everything within it. Further information on ACEmulator, such as content development, can be found on the [official ACE Wiki](https://acemulator.org/wiki/index.php/Main_Page).
 
 ## Contents
-* About ACE
+1. About ACE
 	* Introduction
 	* Main Systems of ACE
 	* General Code Layout
 	* Threading Model
 
-* Getting Started
+2. Getting Started
 	* Creating and Hosting an ACE Server
 	* Setting up a Public Server
 	* Authentication Methods
 
-* Contributing to ACE
-	* Join the ACE Discord
+3. Contributing to ACE
+	* The ACE Discord
 	* Using GitHub Code
 		* [Code Style](https://github.com/ACEmulator/ACE/wiki/Code-Style)
 	* Using GitHub Issues
 	* Using GitHub Projects
 
-* Roadmap
+4. Roadmap
 	* Recently developed
 	* Under development
 	* Tasks to be done
-
-* Glossary
