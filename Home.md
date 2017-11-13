@@ -16,9 +16,10 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 
 * Contributing to ACE
 	* Join the ACE Discord
-	* Using Trello
-	* Using GitHub
-	* [Code Style](https://github.com/ACEmulator/ACE/wiki/Code-Style)
+	* Using GitHub Code
+		* [Code Style](https://github.com/ACEmulator/ACE/wiki/Code-Style)
+	* Using GitHub Issues
+	* Using GitHub Projects
 
 * Roadmap
 	* Recently developed
