@@ -21,7 +21,6 @@ This wiki will cover the mechanics behind ACE and its associated systems, as wel
 	* Using GitHub Issues
 	* Using GitHub Projects
 
-4. [[Roadmap|Roadmap]]
-	* Recently developed
-	* Under development
-	* Tasks to be done
+4. [[Change Log|https://github.com/ACEmulator/ACE/blob/master/changelog.md]]
+
+5. [[Roadmap|Roadmap]]
