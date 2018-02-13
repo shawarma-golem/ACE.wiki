@@ -1,4 +1,3 @@
-## Links
 ### Join us on [Discord](https://discord.gg/mVtGhSv)!
 
 ---
