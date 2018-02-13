@@ -1,6 +1,6 @@
 ![Welcome to the ACE Wiki](https://cdn.discordapp.com/attachments/239047737864093696/389398673907384320/ace-github-wiki-splash-2017-12.png)
 ### Welcome to the ACEmulator GitHub Wiki!
-This wiki will cover the mechanics behind ACE and its associated systems, as well as how to use the emulator to manage an Asheron's Call world and everything within it. Further information on ACEmulator, such as content development, can be found on the [official ACE Wiki](https://acemulator.org/wiki/index.php/Main_Page).
+This wiki will cover the mechanics behind ACE and its associated systems, as well as how to use ACE to manage an Asheron's Call world and everything within it. Further information on ACEmulator can be found on the [official ACE Wiki](https://acemulator.org/wiki/index.php/Main_Page).
 
 ## Contents
 1. [[About ACE|About ACE Core]]
